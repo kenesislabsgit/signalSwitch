@@ -71,9 +71,9 @@ export default function IngestionPage() {
             </p>
 
             {/* Progress bar */}
-            <div className="mt-6 overflow-hidden rounded-full bg-white/28 p-1">
+            <div className="mt-6 overflow-hidden rounded-full bg-[rgba(0,0,0,0.06)] p-1">
               <div
-                className="h-2.5 rounded-full bg-[linear-gradient(90deg,#11263b,var(--teal))] transition-all duration-300 ease-out"
+                className="h-2.5 rounded-full bg-[linear-gradient(90deg,#38bdf8,#0284c7)] transition-all duration-300 ease-out"
                 style={{ width: `${Math.min(progress, 100)}%` }}
               />
             </div>
@@ -93,7 +93,7 @@ export default function IngestionPage() {
                         ? "bg-[var(--teal)]"
                         : index === stageIndex
                           ? "bg-[var(--gold)] animate-breathe"
-                          : "bg-[rgba(132,152,181,0.3)]"
+                          : "bg-[rgba(0,0,0,0.1)]"
                     }`}
                   />
                   <p className="text-sm text-[var(--ink)]">{stage}</p>

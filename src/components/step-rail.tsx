@@ -26,7 +26,7 @@ export function StepRail({ steps, currentIndex }: StepRailProps) {
               <div
                 className={clsx(
                   "h-px w-8 transition-colors duration-300",
-                  isCompleted ? "bg-[var(--teal)]" : "bg-white/28"
+                  isCompleted ? "bg-[var(--teal)]" : "bg-[rgba(0,0,0,0.08)]"
                 )}
               />
             ) : null}
@@ -35,8 +35,8 @@ export function StepRail({ steps, currentIndex }: StepRailProps) {
               href={isCompleted ? step.href : "#"}
               aria-current={isCurrent ? "step" : undefined}
               className={clsx(
-                "flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold transition-all duration-200",
-                isCompleted && "text-[var(--teal)] hover:bg-white/18 cursor-pointer",
+                "flex items-center gap-2 rounded-full px-3 py-2 text-sm font-semibold transition-all duration-200",
+                isCompleted && "text-[var(--teal)] hover:bg-black/5 cursor-pointer",
                 isCurrent && "glass text-[var(--ink)] cursor-default",
                 !isCompleted && !isCurrent && "text-[var(--muted)] cursor-default opacity-60"
               )}
@@ -46,10 +46,10 @@ export function StepRail({ steps, currentIndex }: StepRailProps) {
             >
               <span
                 className={clsx(
-                  "flex h-7 w-7 items-center justify-center rounded-lg text-xs font-bold transition-all duration-300",
-                  isCompleted && "bg-[var(--teal)] text-white shadow-[0_0_16px_rgba(28,181,201,0.4)]",
-                  isCurrent && "bg-[linear-gradient(135deg,#11263b,#1cb5c9)] text-white shadow-[0_0_20px_rgba(28,181,201,0.35)]",
-                  !isCompleted && !isCurrent && "bg-white/24 text-[var(--muted)]"
+                  "flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold transition-all duration-300",
+                  isCompleted && "bg-[var(--teal)] text-white shadow-[0_0_12px_rgba(28,181,201,0.3)]",
+                  isCurrent && "bg-[linear-gradient(180deg,#38bdf8,#0284c7)] text-white shadow-[0_0_16px_rgba(2,132,199,0.35)]",
+                  !isCompleted && !isCurrent && "bg-black/5 text-[var(--muted)]"
                 )}
               >
                 {isCompleted ? (

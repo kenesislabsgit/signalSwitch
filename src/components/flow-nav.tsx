@@ -16,7 +16,7 @@ export function FlowNav({ backHref, backLabel, breadcrumbs, actions }: FlowNavPr
         {backHref ? (
           <Link
             href={backHref}
-            className="group inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-[var(--body)] transition-all duration-200 hover:bg-white/28 hover:text-[var(--ink)]"
+            className="group inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-semibold text-[var(--body)] transition-all duration-200 hover:bg-[rgba(255,255,255,0.06)] hover:text-[var(--ink)]"
           >
             <svg
               width="16"

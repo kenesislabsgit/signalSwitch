@@ -61,10 +61,10 @@ export default function ConnectPage() {
                 return (
                   <button
                     key={provider}
-                    className={`group relative overflow-hidden rounded-2xl border p-5 text-left transition-all duration-250 active:scale-[0.995] ${
+                    className={`group relative overflow-hidden rounded-[24px] border p-5 text-left transition-all duration-250 active:scale-[0.995] ${
                       active
-                        ? "border-[rgba(28,181,201,0.3)] bg-[linear-gradient(135deg,#11263b,rgba(28,181,201,0.86))] text-white shadow-[0_8px_32px_rgba(28,181,201,0.22)]"
-                        : "inset hover-lift hover:bg-white/42"
+                        ? "border-[rgba(14,165,233,0.3)] bg-[linear-gradient(180deg,#38bdf8,#0284c7)] text-white shadow-[0_8px_32px_rgba(2,132,199,0.3)]"
+                        : "inset hover-lift hover:bg-black/5"
                     }`}
                     onClick={() => {
                       setSelectedProvider(provider);
@@ -79,17 +79,17 @@ export default function ConnectPage() {
                           {meta.tagline}
                         </p>
                       </div>
-                      <span className={`badge ${active ? "!bg-white/14 !text-white" : "badge-gold"}`}>
+                      <span className={`badge ${active ? "!bg-[rgba(255,255,255,0.12)] !text-white" : "badge-gold"}`}>
                         {meta.syncedAccounts}
                       </span>
                     </div>
 
                     <div className="mt-4 grid gap-2 md:grid-cols-2">
-                      <div className={`rounded-xl p-3 ${active ? "bg-white/10" : "bg-white/50"}`}>
+                      <div className={`rounded-xl p-3 ${active ? "bg-white/10" : "bg-[rgba(0,0,0,0.04)]"}`}>
                         <p className={`text-xs font-semibold uppercase tracking-widest ${active ? "text-white/50" : "text-[var(--muted)]"}`}>Impact</p>
                         <p className="mt-1 text-sm font-semibold">{meta.closeRateLift}</p>
                       </div>
-                      <div className={`rounded-xl p-3 ${active ? "bg-white/10" : "bg-white/50"}`}>
+                      <div className={`rounded-xl p-3 ${active ? "bg-white/10" : "bg-[rgba(0,0,0,0.04)]"}`}>
                         <p className={`text-xs font-semibold uppercase tracking-widest ${active ? "text-white/50" : "text-[var(--muted)]"}`}>Security</p>
                         <p className="mt-1 text-sm leading-relaxed">{meta.securityNote}</p>
                       </div>
@@ -119,7 +119,7 @@ export default function ConnectPage() {
 
         {/* OAuth modal */}
         {oauthOpen && selectedProvider ? (
-          <div className="fixed inset-0 z-40 flex items-center justify-center bg-[rgba(17,38,59,0.24)] p-6 backdrop-blur-md">
+          <div className="fixed inset-0 z-40 flex items-center justify-center bg-[rgba(240,244,248,0.4)] p-6 backdrop-blur-md">
             <PremiumCard glow="teal" className="glass-strong w-full max-w-lg p-7">
               <p className="label-upper">Secure connection</p>
               <h3 className="display mt-2 text-2xl text-[var(--ink)]">Authorize {selectedProvider}</h3>

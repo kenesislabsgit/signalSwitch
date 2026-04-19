@@ -91,10 +91,10 @@ export default function PlaybookPage() {
                       return (
                         <button
                           key={plat}
-                          className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition-all duration-200 ${
+                          className={`rounded-full px-4 py-2 text-xs font-semibold transition-all duration-200 ${
                             active
-                              ? "bg-[linear-gradient(135deg,#11263b,rgba(28,181,201,0.86))] text-white shadow-[0_4px_16px_rgba(28,181,201,0.2)]"
-                              : "inset text-[var(--body)] hover:bg-white/40"
+                              ? "bg-[linear-gradient(180deg,#38bdf8,#0284c7)] text-white shadow-[0_4px_12px_rgba(2,132,199,0.25)]"
+                              : "inset text-[var(--body)] hover:bg-black/5"
                           }`}
                           onClick={() =>
                             dispatch({ type: "UPDATE_PLAYBOOK", payload: { key: "incumbentTools", value: plat } })
@@ -117,10 +117,10 @@ export default function PlaybookPage() {
                       return (
                         <button
                           key={t}
-                          className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition-all duration-200 ${
+                          className={`rounded-full px-4 py-2 text-xs font-semibold transition-all duration-200 ${
                             active
-                              ? "bg-[linear-gradient(135deg,#ff5c7c,#e8455e)] text-white shadow-[0_4px_16px_rgba(255,92,124,0.2)]"
-                              : "inset text-[var(--body)] hover:bg-white/40"
+                              ? "bg-[linear-gradient(180deg,#fb7185,#e11d48)] text-white shadow-[0_4px_12px_rgba(225,29,72,0.25)]"
+                              : "inset text-[var(--body)] hover:bg-black/5"
                           }`}
                           onClick={() => handleToggle("turnoverTitles", t)}
                         >
@@ -141,10 +141,10 @@ export default function PlaybookPage() {
                       return (
                         <button
                           key={k}
-                          className={`rounded-xl px-3.5 py-2 text-xs font-semibold transition-all duration-200 ${
+                          className={`rounded-full px-4 py-2 text-xs font-semibold transition-all duration-200 ${
                             active
-                              ? "bg-[linear-gradient(135deg,#eab841,#d4a120)] text-white shadow-[0_4px_16px_rgba(234,184,65,0.22)]"
-                              : "inset text-[var(--body)] hover:bg-white/40"
+                              ? "bg-[linear-gradient(180deg,#fcd34d,#d97706)] text-white shadow-[0_4px_12px_rgba(217,119,6,0.25)]"
+                              : "inset text-[var(--body)] hover:bg-black/5"
                           }`}
                           onClick={() => handleToggle("hiringKeywords", k)}
                         >
@@ -162,7 +162,7 @@ export default function PlaybookPage() {
                     <p className="mt-2 text-sm text-[var(--body)]">Events must occur within:</p>
                   </div>
                   <select
-                    className="inset ml-auto px-3 py-2.5 text-sm font-semibold text-[var(--ink)] focus:outline-none focus:ring-2 focus:ring-[rgba(28,181,201,0.3)]"
+                    className="inset ml-auto px-3 py-2.5 text-sm font-semibold text-[var(--ink)] focus:outline-none focus:ring-2 focus:ring-[rgba(14,165,233,0.4)] transition-shadow"
                     value={p.eventWindowDays}
                     onChange={(e) =>
                       dispatch({ type: "UPDATE_PLAYBOOK", payload: { key: "eventWindowDays", value: +e.target.value } })
@@ -218,9 +218,9 @@ export default function PlaybookPage() {
             </PremiumCard>
 
             {/* Summary */}
-            <div className="rounded-2xl bg-[linear-gradient(135deg,#11263b,rgba(28,181,201,0.86))] p-5 text-white shadow-[0_8px_32px_rgba(28,181,201,0.2)]">
+            <div className="rounded-[24px] bg-[linear-gradient(180deg,#38bdf8,#0284c7)] p-6 text-white shadow-[0_8px_32px_rgba(2,132,199,0.3)]">
               <p className="text-xs font-bold uppercase tracking-widest text-white/50">Live recipe summary</p>
-              <p className="mt-2 text-sm leading-relaxed text-white/80">
+              <p className="mt-2 text-sm leading-relaxed text-white/90">
                 Track {p.incumbentTools || "—"} accounts where a {p.turnoverTitles[0] || "—"} exits and a role
                 mentioning {p.hiringKeywords[0] || "—"} appears inside {p.eventWindowDays} days.
               </p>

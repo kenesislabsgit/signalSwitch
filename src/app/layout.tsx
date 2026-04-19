@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Fraunces } from "next/font/google";
+import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import { AppProvider } from "@/lib/state/app-state";
 import { ToastViewport } from "@/components/ui/toast";
@@ -9,9 +9,10 @@ const inter = Inter({
   variable: "--font-sans"
 });
 
-const fraunces = Fraunces({
+const newsreader = Newsreader({
   subsets: ["latin"],
-  variable: "--font-serif"
+  variable: "--font-serif",
+  style: ["normal", "italic"]
 });
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${fraunces.variable}`}>
+      <body className={`${inter.variable} ${newsreader.variable}`}>
         <AppProvider>
           {children}
           <ToastViewport />

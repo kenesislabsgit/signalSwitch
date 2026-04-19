@@ -45,16 +45,16 @@ export default function MappingPage() {
             </div>
 
             {/* Mapping table */}
-            <div className="mt-6 overflow-hidden rounded-2xl border border-[var(--panel-border)]">
+            <div className="mt-6 overflow-hidden rounded-[24px] border border-[var(--panel-border)]">
               <table className="w-full border-collapse">
-                <thead className="bg-white/40 text-left">
+                <thead className="bg-[#f8fafc] text-left border-b border-[rgba(0,0,0,0.06)]">
                   <tr>
                     <th className="px-5 py-3.5 text-xs font-bold uppercase tracking-widest text-[var(--muted)]">SwitchSignal input</th>
                     <th className="px-5 py-3.5 text-xs font-bold uppercase tracking-widest text-[var(--muted)]">CRM field</th>
                   </tr>
                 </thead>
-                <tbody className="bg-white/20">
-                  <tr className="border-t border-white/24">
+                <tbody className="bg-white">
+                  <tr className="border-b border-[rgba(0,0,0,0.06)]">
                     <td className="px-5 py-4">
                       <p className="text-sm font-semibold text-[var(--ink)]">Target company domain</p>
                       <p className="mt-1 text-sm text-[var(--body)]">Ties hiring and leadership events back to the account.</p>
@@ -71,7 +71,7 @@ export default function MappingPage() {
                       </select>
                     </td>
                   </tr>
-                  <tr className="border-t border-white/24">
+                  <tr className="border-b border-[rgba(0,0,0,0.06)]">
                     <td className="px-5 py-4">
                       <p className="text-sm font-semibold text-[var(--ink)]">Closed-lost stage</p>
                       <p className="mt-1 text-sm text-[var(--body)]">Builds the reactivation cohort from dormant accounts.</p>
@@ -118,10 +118,10 @@ export default function MappingPage() {
                 <p className="label-upper">Closed-lost field</p>
                 <p className="mt-1.5 text-sm font-semibold text-[var(--ink)]">{state.onboarding.mapping.lostDealStage}</p>
               </div>
-              <div className="rounded-2xl bg-[linear-gradient(135deg,#11263b,rgba(28,181,201,0.86))] p-5 text-white shadow-[0_8px_32px_rgba(28,181,201,0.2)]">
+              <div className="rounded-[24px] bg-[linear-gradient(180deg,#38bdf8,#0284c7)] p-6 text-white shadow-[0_8px_32px_rgba(2,132,199,0.3)]">
                 <p className="text-xs font-bold uppercase tracking-widest text-white/50">Mock result</p>
                 <p className="mt-2 text-lg font-bold">1,240 dormant accounts ready</p>
-                <p className="mt-2 text-sm leading-relaxed text-white/70">
+                <p className="mt-2 text-sm leading-relaxed text-white/90">
                   The next screen simulates ingestion and prepares the playbook builder.
                 </p>
               </div>
